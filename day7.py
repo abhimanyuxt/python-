@@ -116,6 +116,7 @@ plt.show()
 print("Best-selling product:", product_sales.idxmax())
 print("Total sales:", product_sales.max())
 
+
 #product with most profit 
 print("Best profit generating product :",total_profit.idxmax())
 print("Total Profit :", total_profit.max())
